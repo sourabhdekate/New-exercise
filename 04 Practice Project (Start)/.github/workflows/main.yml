@@ -12,4 +12,7 @@ jobs:
              run: npm run lint
             -name: run 
              run: npm test 
-            
+            -name: build code 
+             run: npm run build
+            -name: deploy
+             run: echo "Deploying... "
